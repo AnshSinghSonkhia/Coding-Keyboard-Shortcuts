@@ -37,6 +37,11 @@
     <td>Alt+F7</td>
     <td>Show all places where a code element is used across your project.</td>
   </tr>
+  <tr>
+    <td>Rename</td>
+    <td>Shift+F6</td>
+    <td>Rename a variable, function, or class and update its references across the project.</td>
+  </tr>
   
    <tr>
     <td>Make Configuration and Run</td>
